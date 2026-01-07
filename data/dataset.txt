@@ -1,0 +1,7 @@
+# Minimal dataset example for initial training
+# Replace with your own clean, task-specific data
+
+# Each line: input\toutput
+hello world\thello world
+foo bar\tfoo bar
+lorem ipsum\tlorem ipsum
