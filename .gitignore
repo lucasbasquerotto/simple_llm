@@ -1,2 +1,3 @@
 # Compiled Python bytecode
 *.py[cod]
+/rust/target
